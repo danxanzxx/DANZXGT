@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Daniel Flores | Desarrollador Profesional</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            box-sizing: border-box;
+        }
+        
+        .professional-shadow {
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(255, 255, 255, 0.08);
+        }
+        
+        .glow-effect {
+            position: relative;
+        }
+        
+        .glow-effect::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(45deg, rgba(6, 182, 212, 0.08), rgba(59, 130, 246, 0.08));
+            border-radius: inherit;
+            z-index: -1;
+            filter: blur(25px);
+            opacity: 0.6;
+        }
+        
+        .animate-float {
+            animation: float 8s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-8px); }
+        }
+        
+        .gradient-bg {
+            background: #000000;
+            min-height: 100%;
+        }
+        
+        .success-message {
+            background: linear-gradient(135deg, rgba(34, 197, 94, 0.15), rgba(22, 163, 74, 0.15));
+            border: 1px solid rgba(34, 197, 94, 0.4);
+            color: #22c55e;
+            backdrop-filter: blur(10px);
+        }
+        
+        .glass-effect {
+            background: rgba(15, 23, 42, 0.85);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        
+        .input-focus {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .input-focus:focus {
+            background: rgba(30, 41, 59, 0.8);
+            border-color: rgba(6, 182, 212, 0.6);
+            box-shadow: 0 0 0 3px rgba(6, 182, 212, 0.1);
+        }
+        
+        .service-card {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .service-card:hover {
+            transform: translateY(-8px) scale(1.02);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+        }
+        
+        .contact-type-card {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .contact-type-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+        }
+        
+        input[type="radio"]:checked + .contact-type-card {
+            border-color: rgba(6, 182, 212, 0.8);
+            background: linear-gradient(135deg, rgba(6, 182, 212, 0.2), rgba(59, 130, 246, 0.2));
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="gradient-bg text-white font-sans">
+    <div class="min-h-full py-16 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <!-- Header -->
+            <div class="text-center mb-12 sm:mb-16 lg:mb-20">
+                <!-- Botón Volver -->
+                <div class="flex justify-start mb-6 sm:mb-8 lg:mb-10">
+                    <a href="index.html" 
+                       class="inline-flex items-center bg-gradient-to-r from-slate-700 to-slate-800 hover:from-slate-600 hover:to-slate-700 text-white font-semibold py-2 sm:py-3 px-4 sm:px-6 rounded-xl transition-all duration-300 transform hover:scale-105 hover:shadow-lg group">
+                        <i class="fas fa-arrow-left mr-2 sm:mr-3 group-hover:-translate-x-1 transition-transform duration-300 text-sm sm:text-base"></i>
+                        <span class="text-sm sm:text-base">Volver</span>
+                    </a>
+                </div>
+                
+                <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-7xl font-bold text-white mb-4 sm:mb-6 lg:mb-8 animate-float tracking-tight px-4">
+                    Contacto Profesional
+                </h1>
+                <p class="text-base sm:text-lg lg:text-xl text-white max-w-4xl mx-auto leading-relaxed px-4">
+                    Transformo ideas en soluciones tecnológicas innovadoras. Hablemos sobre tu próximo proyecto.
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-6 sm:gap-8 lg:gap-12 xl:gap-20 items-start">
+                <!-- Información de contacto -->
+                <div class="space-y-6 sm:space-y-8 lg:space-y-10">
+                    <div class="glass-effect p-6 sm:p-8 lg:p-10 rounded-2xl sm:rounded-3xl professional-shadow glow-effect">
+                        <h3 class="text-xl sm:text-2xl lg:text-3xl font-bold text-cyan-400 mb-6 sm:mb-8 tracking-wide">Información de Contacto</h3>
+                        
+                        <div class="space-y-6 sm:space-y-8">
+                            <div class="flex items-center space-x-4 sm:space-x-6">
+                                <div class="w-12 h-12 sm:w-14 sm:h-14 lg:w-16 lg:h-16 bg-gradient-to-r from-cyan-500 to-blue-600 rounded-xl sm:rounded-2xl flex items-center justify-center shadow-lg">
+                                    <i class="fas fa-envelope text-white text-lg sm:text-xl"></i>
+                                </div>
+                                <div>
+                                    <p class="text-slate-400 text-xs sm:text-sm uppercase tracking-wider font-medium">Email Profesional</p>
+                                    <p class="text-white font-semibold text-sm sm:text-base lg:text-lg break-all">programadordanxz@gmail.com</p>
+                                </div>
+                            </div>
+                            
+                            <div class="pt-4 sm:pt-6">
+                                <a href="#" onclick="downloadCV()" 
+                                   class="flex items-center justify-center w-full bg-gradient-to-r from-emerald-600 to-teal-700 hover:from-emerald-700 hover:to-teal-800 text-white font-bold py-3 sm:py-4 lg:py-5 px-4 sm:px-6 lg:px-8 rounded-xl sm:rounded-2xl transition-all duration-400 transform hover:scale-[1.02] hover:shadow-2xl hover:shadow-emerald-500/30 group">
+                                    <i class="fas fa-download mr-2 sm:mr-3 lg:mr-4 group-hover:animate-bounce text-sm sm:text-base lg:text-lg"></i>
+                                    <span class="text-sm sm:text-base lg:text-lg">Descargar Currículum Vitae</span>
+                                </a>
+                                <p class="text-slate-500 text-xs sm:text-sm text-center mt-2 sm:mt-3 font-medium">Documento PDF • Actualizado Diciembre 2024</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="glass-effect p-6 sm:p-8 lg:p-10 rounded-2xl sm:rounded-3xl professional-shadow">
+                        <h3 class="text-xl sm:text-2xl lg:text-3xl font-bold text-cyan-400 mb-6 sm:mb-8 tracking-wide">Especialidades Técnicas</h3>
+                        <div class="grid grid-cols-2 gap-3 sm:gap-4 lg:gap-6">
+                            <div class="service-card text-center p-3 sm:p-4 lg:p-6 bg-gradient-to-br from-blue-600/15 to-cyan-600/15 rounded-xl sm:rounded-2xl border border-blue-500/20">
+                                <i class="fas fa-robot text-xl sm:text-2xl lg:text-3xl text-blue-400 mb-2 sm:mb-3 lg:mb-4"></i>
+                                <p class="text-sm sm:text-base text-slate-300 font-medium">Automatización</p>
+                                <p class="text-xs text-slate-500 mt-1 sm:mt-2">Procesos inteligentes</p>
+                            </div>
+                            <div class="service-card text-center p-3 sm:p-4 lg:p-6 bg-gradient-to-br from-green-600/15 to-teal-600/15 rounded-xl sm:rounded-2xl border border-green-500/20">
+                                <i class="fas fa-chart-line text-xl sm:text-2xl lg:text-3xl text-green-400 mb-2 sm:mb-3 lg:mb-4"></i>
+                                <p class="text-sm sm:text-base text-slate-300 font-medium">Análisis de Datos</p>
+                                <p class="text-xs text-slate-500 mt-1 sm:mt-2">Business Intelligence</p>
+                            </div>
+                            <div class="service-card text-center p-3 sm:p-4 lg:p-6 bg-gradient-to-br from-purple-600/15 to-pink-600/15 rounded-xl sm:rounded-2xl border border-purple-500/20">
+                                <i class="fas fa-code text-xl sm:text-2xl lg:text-3xl text-purple-400 mb-2 sm:mb-3 lg:mb-4"></i>
+                                <p class="text-sm sm:text-base text-slate-300 font-medium">Desarrollo Web</p>
+                                <p class="text-xs text-slate-500 mt-1 sm:mt-2">Full Stack Solutions</p>
+                            </div>
+                            <div class="service-card text-center p-3 sm:p-4 lg:p-6 bg-gradient-to-br from-orange-600/15 to-red-600/15 rounded-xl sm:rounded-2xl border border-orange-500/20">
+                                <i class="fas fa-database text-xl sm:text-2xl lg:text-3xl text-orange-400 mb-2 sm:mb-3 lg:mb-4"></i>
+                                <p class="text-sm sm:text-base text-slate-300 font-medium">Bases de Datos</p>
+                                <p class="text-xs text-slate-500 mt-1 sm:mt-2">Arquitectura escalable</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Disponibilidad -->
+                    <div class="glass-effect p-6 sm:p-8 lg:p-10 rounded-2xl sm:rounded-3xl professional-shadow">
+                        <h3 class="text-xl sm:text-2xl lg:text-3xl font-bold text-cyan-400 mb-4 sm:mb-6 tracking-wide">Disponibilidad</h3>
+                        <div class="space-y-3 sm:space-y-4">
+                            <div class="flex items-center justify-between">
+                                <span class="text-slate-300 text-sm sm:text-base">Tiempo de respuesta</span>
+                                <span class="text-emerald-400 font-semibold text-sm sm:text-base">24-48 horas</span>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="text-slate-300 text-sm sm:text-base">Modalidad de trabajo</span>
+                                <span class="text-cyan-400 font-semibold text-sm sm:text-base">Remoto/Híbrido</span>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="text-slate-300 text-sm sm:text-base">Zona</span>
+                                <span class="text-blue-400 font-semibold text-sm sm:text-base">Ciudad de Guatemala</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formulario de contacto -->
+                <div class="glass-effect p-6 sm:p-8 lg:p-10 rounded-2xl sm:rounded-3xl professional-shadow">
+                    <h3 class="text-xl sm:text-2xl lg:text-3xl font-bold text-cyan-400 mb-6 sm:mb-8 tracking-wide">Solicitar Consulta</h3>
+                    
+                    <form id="contactForm" class="space-y-6 sm:space-y-8">
+                        <div class="mb-6 sm:mb-8">
+                            <label class="block text-xs sm:text-sm font-semibold text-slate-300 mb-3 sm:mb-4 uppercase tracking-wider">Tipo de Contacto</label>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="tipoContacto" value="oferta-trabajo" class="sr-only" required>
+                                    <div class="contact-type-card p-4 sm:p-5 lg:p-6 bg-gradient-to-br from-emerald-600/20 to-green-600/20 rounded-xl sm:rounded-2xl border-2 border-emerald-500/30 text-center transition-all duration-300">
+                                        <i class="fas fa-briefcase text-2xl sm:text-3xl text-emerald-400 mb-2 sm:mb-3"></i>
+                                        <p class="text-white font-semibold text-sm sm:text-base">Oferta de Trabajo</p>
+                                        <p class="text-slate-400 text-xs sm:text-sm mt-1 sm:mt-2">Tengo una oportunidad laboral</p>
+                                    </div>
+                                </label>
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="tipoContacto" value="solicitar-servicio" class="sr-only" required>
+                                    <div class="contact-type-card p-4 sm:p-5 lg:p-6 bg-gradient-to-br from-blue-600/20 to-cyan-600/20 rounded-xl sm:rounded-2xl border-2 border-blue-500/30 text-center transition-all duration-300">
+                                        <i class="fas fa-handshake text-2xl sm:text-3xl text-blue-400 mb-2 sm:mb-3"></i>
+                                        <p class="text-white font-semibold text-sm sm:text-base">Solicitar Servicio</p>
+                                        <p class="text-slate-400 text-xs sm:text-sm mt-1 sm:mt-2">Necesito un servicio técnico</p>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6 lg:gap-8">
+                            <div>
+                                <label for="nombre" class="block text-xs sm:text-sm font-semibold text-slate-300 mb-2 sm:mb-3 uppercase tracking-wider">Nombre Completo</label>
+                                <input type="text" id="nombre" name="nombre"
+                                       class="input-focus w-full px-3 sm:px-4 lg:px-5 py-3 sm:py-4 bg-slate-900/60 border border-slate-600/50 rounded-xl text-white placeholder-slate-500 focus:outline-none transition-all duration-300 text-sm sm:text-base"
+                                       placeholder="Ingresa tu nombre completo">
+                            </div>
+                            <div>
+                                <label for="email" class="block text-xs sm:text-sm font-semibold text-slate-300 mb-2 sm:mb-3 uppercase tracking-wider">Email</label>
+                                <input type="email" id="email" name="email"
+                                       class="input-focus w-full px-3 sm:px-4 lg:px-5 py-3 sm:py-4 bg-slate-900/60 border border-slate-600/50 rounded-xl text-white placeholder-slate-500 focus:outline-none transition-all duration-300 text-sm sm:text-base"
+                                       placeholder="tu@email.com">
+                            </div>
+                        </div>
+                        
+                        <!-- Campos específicos para ofertas de trabajo -->
+                        <div id="campos-trabajo" class="space-y-4 sm:space-y-6 lg:space-y-8" style="display: none;">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6 lg:gap-8">
+                                <div>
+                                    <label for="empresa-trabajo" class="block text-xs sm:text-sm font-semibold text-slate-300 mb-2 sm:mb-3 uppercase tracking-wider">Empresa</label>
+                                    <input type="text" id="empresa-trabajo" name="empresa"
+                                           class="input-focus w-full px-3 sm:px-4 lg:px-5 py-3 sm:py-4 bg-slate-900/60 border border-slate-600/50 rounded-xl text-white placeholder-slate-500 focus:outline-none transition-all duration-300 text-sm sm:text-base"
+                                           placeholder="Nombre de la empresa">
+                                </div>
+                                <div>
+                                    <label for="posicion" class="block text-xs sm:text-sm font-semibold text-slate-300 mb-2 sm:mb-3 uppercase tracking-wider">Posición Ofrecida</label>
+                                    <select id="posicion" name="posicion"
+                                            class="input-focus w-full px-3 sm:px-4 lg:px-5 py-3 sm:py-4 bg-slate-900/60 border border-slate-600/50 rounded-xl text-white focus:outline-none transition-all duration-300 text-sm sm:text-base">
+                                        <option value="">Selecciona la posición</option>
+                                        <option value="frontend-developer">Frontend Developer</option>
+                                        <option value="backend-developer">Backend Developer</option>
+                                        <option value="fullstack-developer">Full Stack Developer</option>
+                                        <option value="data-analyst">Analista de Datos</option>
+                                        <option value="automation-specialist">Especialista en Automatización</option>
+                                        <option value="freelance-project">Proyecto Freelance</option>
+                                        <option value="otro">Otro</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <label for="descripcion-oferta" class="block text-xs sm:text-sm font-semibold text-slate-300 mb-2 sm:mb-3 uppercase tracking-wider">Descripción de la Oferta</label>
+                                <textarea id="descripcion-oferta" name="mensaje" rows="6"
+                                          class="input-focus w-full px-3 sm:px-4 lg:px-5 py-3 sm:py-4 bg-slate-900/60 border border-slate-600/50 rounded-xl text-white placeholder-slate-500 focus:outline-none transition-all duration-300 resize-none text-sm sm:text-base"
+                                          placeholder="Describe la oferta de trabajo: responsabilidades, salario, modalidad, beneficios, requisitos..."></textarea>
+                            </div>
+                        </div>
+
+                        <!-- Campos específicos para solicitar servicios -->
+                        <div id="campos-servicio" class="space-y-4 sm:space-y-6 lg:space-y-8" style="display: none;">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6 lg:gap-8">
+                                <div>
+                                    <label for="ocupacion" class="block text-xs sm:text-sm font-semibold text-slate-300 mb-2 sm:mb-3 uppercase tracking-wider">Tu Ocupación</label>
+                                    <input type="text" id="ocupacion" name="ocupacion"
+                                           class="input-focus w-full px-3 sm:px-4 lg:px-5 py-3 sm:py-4 bg-slate-900/60 border border-slate-600/50 rounded-xl text-white placeholder-slate-500 focus:outline-none transition-all duration-300 text-sm sm:text-base"
+                                           placeholder="Ej: CEO, Gerente, Emprendedor">
+                                </div>
+                                <div>
+                                    <label for="como-conociste" class="block text-xs sm:text-sm font-semibold text-slate-300 mb-2 sm:mb-3 uppercase tracking-wider">¿Cómo me conociste?</label>
+                                    <select id="como-conociste" name="comoConociste"
+                                            class="input-focus w-full px-3 sm:px-4 lg:px-5 py-3 sm:py-4 bg-slate-900/60 border border-slate-600/50 rounded-xl text-white focus:outline-none transition-all duration-300 text-sm sm:text-base">
+                                        <option value="">Selecciona una opción</option>
+                                        <option value="linkedin">LinkedIn</option>
+                                        <option value="github">GitHub</option>
+                                        <option value="referencia">Referencia de alguien</option>
+                                        <option value="google">Búsqueda en Google</option>
+                                        <option value="redes-sociales">Redes Sociales</option>
+                                        <option value="otro">Otro</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6 lg:gap-8">
+                                <div>
+                                    <label for="empresa-servicio" class="block text-xs sm:text-sm font-semibold text-slate-300 mb-2 sm:mb-3 uppercase tracking-wider">Empresa (Opcional)</label>
+                                    <input type="text" id="empresa-servicio" name="empresa"
+                                           class="input-focus w-full px-3 sm:px-4 lg:px-5 py-3 sm:py-4 bg-slate-900/60 border border-slate-600/50 rounded-xl text-white placeholder-slate-500 focus:outline-none transition-all duration-300 text-sm sm:text-base"
+                                           placeholder="Nombre de tu empresa">
+                                </div>
+                                <div>
+                                    <label for="servicio-tipo" class="block text-xs sm:text-sm font-semibold text-slate-300 mb-2 sm:mb-3 uppercase tracking-wider">Tipo de Servicio</label>
+                                    <select id="servicio-tipo" name="tipoServicio"
+                                            class="input-focus w-full px-3 sm:px-4 lg:px-5 py-3 sm:py-4 bg-slate-900/60 border border-slate-600/50 rounded-xl text-white focus:outline-none transition-all duration-300 text-sm sm:text-base">
+                                        <option value="">Selecciona el servicio</option>
+                                        <option value="desarrollo-web">Desarrollo Web Completo</option>
+                                        <option value="automatizacion">Automatización de Procesos</option>
+                                        <option value="analisis-datos">Análisis de Datos & BI</option>
+                                        <option value="bases-datos">Arquitectura de Datos</option>
+                                        <option value="consultoria">Consultoría Técnica</option>
+                                        <option value="integracion">Integración de Sistemas</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <label for="descripcion-servicio" class="block text-xs sm:text-sm font-semibold text-slate-300 mb-2 sm:mb-3 uppercase tracking-wider">Descripción del Servicio</label>
+                                <textarea id="descripcion-servicio" name="mensaje" rows="6"
+                                          class="input-focus w-full px-3 sm:px-4 lg:px-5 py-3 sm:py-4 bg-slate-900/60 border border-slate-600/50 rounded-xl text-white placeholder-slate-500 focus:outline-none transition-all duration-300 resize-none text-sm sm:text-base"
+                                          placeholder="Describe tu proyecto en detalle: objetivos, tecnologías preferidas, cronograma, presupuesto estimado, alcance..."></textarea>
+                            </div>
+                        </div>
+                        
+                        <button type="submit" 
+                                class="w-full bg-gradient-to-r from-cyan-600 to-blue-700 hover:from-cyan-700 hover:to-blue-800 text-white font-bold py-3 sm:py-4 lg:py-5 px-4 sm:px-6 lg:px-8 rounded-xl sm:rounded-2xl transition-all duration-400 transform hover:scale-[1.02] hover:shadow-2xl hover:shadow-cyan-500/30 flex items-center justify-center group text-sm sm:text-base lg:text-lg">
+                            <i class="fas fa-paper-plane mr-2 sm:mr-3 lg:mr-4 group-hover:translate-x-2 transition-transform duration-300"></i>
+                            <span>Enviar Solicitud de Consulta</span>
+                        </button>
+                    </form>
+                    
+                    <!-- Mensaje de éxito -->
+                    <div id="successMessage" class="hidden mt-6 sm:mt-8 p-4 sm:p-6 rounded-xl sm:rounded-2xl success-message">
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle mr-3 sm:mr-4 text-lg sm:text-xl"></i>
+                            <div>
+                                <p class="font-semibold text-sm sm:text-base">¡Solicitud enviada exitosamente!</p>
+                                <p class="text-xs sm:text-sm opacity-90 mt-1">Te contactaré dentro de las próximas 24-48 horas para programar una consulta inicial.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Función para descargar CV
+        function downloadCV() {
+            try {
+                // Crear enlace temporal para descarga
+                const link = document.createElement('a');
+                link.href = 'CVFLORES.pdf';
+                link.download = 'CV_Daniel_Flores.pdf';
+                link.style.display = 'none';
+                
+                // Agregar al DOM, hacer clic y remover
+                document.body.appendChild(link);
+                link.click();
+                document.body.removeChild(link);
+                
+                // Mostrar notificación de éxito
+                showNotification('¡CV descargado exitosamente!', 'success');
+                
+            } catch (error) {
+                // Si hay error, mostrar notificación
+                showNotification('Error al descargar el CV. Por favor, intenta nuevamente.', 'error');
+            }
+        }
+
+        // Manejo del selector de tipo de contacto
+        document.querySelectorAll('input[name="tipoContacto"]').forEach(radio => {
+            radio.addEventListener('change', function() {
+                const camposTrabajo = document.getElementById('campos-trabajo');
+                const camposServicio = document.getElementById('campos-servicio');
+                
+                if (this.value === 'oferta-trabajo') {
+                    camposTrabajo.style.display = 'block';
+                    camposServicio.style.display = 'none';
+                } else {
+                    camposTrabajo.style.display = 'none';
+                    camposServicio.style.display = 'block';
+                }
+            });
+        });
+
+        // Manejo del formulario de contacto
+        document.getElementById('contactForm').addEventListener('submit', async function(e) {
+            e.preventDefault();
+            
+            const formData = new FormData(this);
+            const data = Object.fromEntries(formData);
+            
+            // Validar solo campos básicos obligatorios
+            if (!data.tipoContacto || !data.nombre || !data.email) {
+                showNotification('Por favor, completa al menos: tipo de contacto, nombre y email', 'error');
+                return;
+            }
+            
+            // Validar email
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailRegex.test(data.email)) {
+                showNotification('Por favor, ingresa un email válido', 'error');
+                return;
+            }
+            
+            const submitButton = this.querySelector('button[type="submit"]');
+            const originalText = submitButton.innerHTML;
+            
+            submitButton.innerHTML = '<i class="fas fa-spinner fa-spin mr-2 sm:mr-3 lg:mr-4"></i>Enviando solicitud...';
+            submitButton.disabled = true;
+            submitButton.classList.add('opacity-75');
+            
+            try {
+                // Enviar datos a Formspree
+                const response = await fetch('https://formspree.io/f/mgvnppba', {
+                    method: 'POST',
+                    body: formData,
+                    headers: {
+                        'Accept': 'application/json'
+                    }
+                });
+                
+                if (response.ok) {
+                    document.getElementById('successMessage').classList.remove('hidden');
+                    this.reset();
+                    
+                    // Ocultar campos específicos al resetear
+                    document.getElementById('campos-trabajo').style.display = 'none';
+                    document.getElementById('campos-servicio').style.display = 'none';
+                    
+                    showNotification('¡Mensaje enviado exitosamente!', 'success');
+                    
+                    setTimeout(() => {
+                        document.getElementById('successMessage').classList.add('hidden');
+                    }, 8000);
+                } else {
+                    throw new Error('Error en el envío');
+                }
+            } catch (error) {
+                showNotification('Error al enviar el mensaje. Por favor, intenta nuevamente.', 'error');
+            } finally {
+                submitButton.innerHTML = originalText;
+                submitButton.disabled = false;
+                submitButton.classList.remove('opacity-75');
+            }
+        });
+
+        function showNotification(message, type = 'info') {
+            const notification = document.createElement('div');
+            let bgColor, icon;
+            
+            if (type === 'error') {
+                bgColor = 'from-red-600 to-red-700';
+                icon = 'exclamation-triangle';
+            } else if (type === 'success') {
+                bgColor = 'from-green-600 to-green-700';
+                icon = 'check-circle';
+            } else {
+                bgColor = 'from-blue-600 to-blue-700';
+                icon = 'info-circle';
+            }
+            
+            notification.className = `fixed top-4 sm:top-6 right-4 sm:right-6 left-4 sm:left-auto bg-gradient-to-r ${bgColor} text-white px-4 sm:px-6 lg:px-8 py-3 sm:py-4 rounded-xl sm:rounded-2xl shadow-2xl z-50 transform translate-x-full sm:translate-x-full transition-transform duration-500 max-w-sm sm:max-w-md`;
+            notification.innerHTML = `<i class="fas fa-${icon} mr-2 sm:mr-3 text-sm sm:text-base"></i><span class="text-sm sm:text-base">${message}</span>`;
+            
+            document.body.appendChild(notification);
+            
+            setTimeout(() => {
+                notification.classList.remove('translate-x-full');
+            }, 100);
+            
+            setTimeout(() => {
+                notification.classList.add('translate-x-full');
+                setTimeout(() => {
+                    if (document.body.contains(notification)) {
+                        document.body.removeChild(notification);
+                    }
+                }, 500);
+            }, 4000);
+        }
+
+        // Efectos mejorados para las tarjetas de servicios
+        document.querySelectorAll('.service-card').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-8px) scale(1.02)';
+                this.style.boxShadow = '0 20px 40px rgba(0, 0, 0, 0.3)';
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0) scale(1)';
+                this.style.boxShadow = '';
+            });
+        });
+
+        // Animación de entrada para elementos
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.glass-effect').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'opacity 0.8s ease, transform 0.8s ease';
+            observer.observe(el);
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'98e42ff2419f4143',t:'MTc2MDQxNDYxMC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
